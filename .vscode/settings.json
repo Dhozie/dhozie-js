@@ -1,0 +1,28 @@
+{
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "editor.rulers": [100],
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  "search.exclude": {
+    "dist/**": true
+  },
+  "files.watcherExclude": {
+    "**/dist/**": true
+  },
+  "files.associations": {
+    "*.mjs": "javascript"
+  },
+
+  // Live Server must serve the build output, not the source tree: the site
+  // links to absolute paths (/assets/...) and uses pretty URLs (/learn/x/).
+  "liveServer.settings.root": "/dist",
+  "liveServer.settings.ignoreFiles": ["**/*.md"]
+}

@@ -1,0 +1,54 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "title": "Foundations",
+      "topics": ["Introduction to JavaScript", "Syntax", "Variables", "Data types"]
+    },
+    {
+      "stage": 2,
+      "title": "Core JavaScript",
+      "topics": ["Operators", "Conditions", "Loops"]
+    },
+    {
+      "stage": 3,
+      "title": "Functions",
+      "topics": ["Declarations", "Expressions", "Arrow functions", "Scope"]
+    },
+    {
+      "stage": 4,
+      "title": "Data structures",
+      "topics": ["Arrays", "Objects", "Array methods"]
+    },
+    {
+      "stage": 5,
+      "title": "DOM manipulation",
+      "topics": ["Selecting elements", "Changing content", "Styling", "Creating elements"]
+    },
+    {
+      "stage": 6,
+      "title": "Events",
+      "topics": ["Event listeners", "The event object", "Propagation", "Forms"]
+    },
+    {
+      "stage": 7,
+      "title": "Browser APIs",
+      "topics": ["localStorage", "sessionStorage", "Timers", "JSON"]
+    },
+    {
+      "stage": 8,
+      "title": "Asynchronous JavaScript",
+      "topics": ["Callbacks", "Promises", "async / await"]
+    },
+    {
+      "stage": 9,
+      "title": "Working with APIs",
+      "topics": ["fetch", "HTTP and status codes", "Error handling", "Rendering remote data"]
+    },
+    {
+      "stage": 10,
+      "title": "Advanced concepts",
+      "topics": ["Closures", "Prototypes", "Modules", "Classes"]
+    }
+  ]
+}

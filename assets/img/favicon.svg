@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dhozie.js">
+  <rect width="64" height="64" rx="14" fill="#0b1220"/>
+  <path d="M24 20 13 32l11 12" fill="none" stroke="#ff9f43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 20l11 12-11 12" fill="none" stroke="#ff9f43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 17 29 47" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+</svg>

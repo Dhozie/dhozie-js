@@ -1,0 +1,14 @@
+{
+  "name": "dhozie-js",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dhozie.js — a personal JavaScript learning journal by Okoli Chidozie Kingsley.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && node tools/serve.mjs dist 4000"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

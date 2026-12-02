@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build site",
+      "detail": "node build.mjs — regenerates dist/ and validates content",
+      "type": "shell",
+      "command": "node",
+      "args": ["build.mjs"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Preview site",
+      "detail": "builds, then serves dist/ on http://127.0.0.1:4000",
+      "type": "shell",
+      "command": "node",
+      "args": ["tools/serve.mjs", "dist", "4000"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Build and preview",
+      "detail": "build once, then start the preview server",
+      "dependsOrder": "sequence",
+      "dependsOn": ["Build site", "Preview site"],
+      "problemMatcher": []
+    }
+  ]
+}
