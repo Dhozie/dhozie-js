@@ -26,6 +26,9 @@ function formatDate(iso) {
 
 const plural = (count, one, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 
+/** A link into a file inside a repo reads better as "Source" than "Repository". */
+const repoLabel = (url) => (/\/blob\//.test(url) ? "Source" : "Repository");
+
 function sectionHead(title, href, linkLabel) {
   return `<div class="section__head">
       <h2 class="section__title">${title}</h2>
@@ -342,7 +345,7 @@ export function projects({ projects: list }) {
         <p class="project-card__summary">${escapeHtml(project.summary)}</p>
         <ul class="tag-list">${project.stack.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
         <p class="project-card__links">
-          ${project.repo ? `<a href="${escapeHtml(project.repo)}" rel="noopener">Repository</a>` : `<span class="muted">No repository yet</span>`}
+          ${project.repo ? `<a href="${escapeHtml(project.repo)}" rel="noopener">${repoLabel(project.repo)}</a>` : `<span class="muted">No repository yet</span>`}
           ${project.demo ? `<a href="${escapeHtml(project.demo)}">Live demo</a>` : `<span class="muted">No live demo yet</span>`}
         </p>
       </article>`
@@ -367,7 +370,7 @@ export function projects({ projects: list }) {
 }
 
 export function projectPage({ project, relatedLessons, widget }) {
-  const links = `<li>${project.repo ? `<a href="${escapeHtml(project.repo)}" rel="noopener">Repository</a>` : `<span class="muted">No repository yet</span>`}</li>
+  const links = `<li>${project.repo ? `<a href="${escapeHtml(project.repo)}" rel="noopener">${repoLabel(project.repo)}</a>` : `<span class="muted">No repository yet</span>`}</li>
       <li>${project.demo ? `<a href="${escapeHtml(project.demo)}">Live demo</a>` : `<span class="muted">No live demo yet</span>`}</li>`;
 
   const demoBlock = project.embed
