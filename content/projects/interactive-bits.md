@@ -3,6 +3,7 @@ title: Counter and back-to-top
 summary: Two small pieces of polish I kept rebuilding by hand — a number that counts up when you reach it, and an arrow that appears once you've scrolled far enough to want one.
 status: built
 stack: [HTML, CSS, JavaScript]
+repo: https://github.com/Dhozie/dhozie-js/blob/main/assets/js/main.js
 demo: /projects/interactive-bits/#demo
 widget: counter
 date: 2026-12-02
